@@ -1,4 +1,9 @@
 # Changelog
+## 0.0.6
+- Fix air purifier sensors information on accesory settings
+
+## 0.0.5
+- Fix aircon power states & swing errors
 
 ## 0.0.4
 - Bug fix and under the hood improvement

@@ -73,7 +73,7 @@ var XiaomiAirPurifier = function(platform, config, variant = 'original') {
     if(!this.config['ledBulbDisable'] && this.config['ledBulbName'] && this.config['ledBulbName'] != "") {
         this.accessories['ledBulbAccessory'] = new XiaomiAirPurifierLEDBulbAccessory(this);
     }
-    if(!this.config['airQualityDisable'] && this.config['airQualityName'] && this.config['airQualityName'] != "") {
+    if(!this.config['airQualityDisable']) {
         this.accessories['airQualityAccessory'] = new XiaomiAirPurifierAirQualityAccessory(this);
     }
     var accessoriesArr = this.obj2array(this.accessories);
@@ -622,7 +622,7 @@ var XiaomiAirPurifierAirQualityAccessory = function(dThis) {
     this.profile = dThis.profile;
     this.firmwareRevision = dThis.firmwareRevision;
     this.serialNumber = dThis.serialNumber;
-    this.name = dThis.config['airQualityName'];
+    this.name = dThis.config['airQualityName']?.trim() || (dThis.config['airPurifierName'] || dThis.profile.label) + ' Air Quality';
     this.platform = dThis.platform;
 }
 

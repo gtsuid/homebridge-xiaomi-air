@@ -1,6 +1,6 @@
 {
   "name": "homebridge-xiaomi-air",
-  "version": "0.0.5",
+  "version": "0.0.6",
   "description": "Xiaomi air purifier plugin for Homebridge",
   "keywords": [
     "homebridge-plugin",

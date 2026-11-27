@@ -58,133 +58,78 @@
                 {
                   "title": "Air Purifier 3",
                   "enum": [
-                    "XiaomiAirPurifier3"
+                    "XiaomiAirPurifier3",
+                    "MiAirPurifier3"
                   ]
                 },
                 {
                   "title": "Air Purifier 3H",
                   "enum": [
-                    "XiaomiAirPurifier3H"
+                    "XiaomiAirPurifier3H",
+                    "MiAirPurifier3H"
                   ]
                 },
                 {
                   "title": "Air Purifier 3C",
                   "enum": [
-                    "XiaomiAirPurifier3C"
+                    "XiaomiAirPurifier3C",
+                    "MiAirPurifier3C"
                   ]
                 },
                 {
                   "title": "Air Purifier 4",
                   "enum": [
-                    "XiaomiAirPurifier4"
+                    "XiaomiAirPurifier4",
+                    "MiAirPurifier4"
                   ]
                 },
                 {
                   "title": "Air Purifier 4 Lite",
                   "enum": [
-                    "XiaomiAirPurifier4Lite"
+                    "XiaomiAirPurifier4Lite",
+                    "MiAirPurifier4Lite"
                   ]
                 },
                 {
                   "title": "Air Purifier 4 Pro",
                   "enum": [
-                    "XiaomiAirPurifier4Pro"
+                    "XiaomiAirPurifier4Pro",
+                    "MiAirPurifier4Pro"
                   ]
                 },
                 {
                   "title": "Air Purifier 4 Compact",
                   "enum": [
-                    "XiaomiAirPurifier4Compact"
+                    "XiaomiAirPurifier4Compact",
+                    "MiAirPurifier4Compact"
                   ]
                 },
                 {
                   "title": "Air Purifier 5",
                   "enum": [
-                    "XiaomiAirPurifier5"
+                    "XiaomiAirPurifier5",
+                    "MiAirPurifier5"
                   ]
                 },
                 {
                   "title": "Air Purifier 5 Pro",
                   "enum": [
-                    "XiaomiAirPurifier5Pro"
-                  ]
-                },
-                {
-                  "title": "Air Purifier 5 (type alias)",
-                  "enum": [
-                    "MiAirPurifier5"
-                  ]
-                },
-                {
-                  "title": "Air Purifier 5 Pro (type alias)",
-                  "enum": [
+                    "XiaomiAirPurifier5Pro",
                     "MiAirPurifier5Pro"
                   ]
                 },
                 {
                   "title": "Air Purifier 6 (mc6 / ma6)",
                   "enum": [
-                    "XiaomiAirPurifier6"
+                    "XiaomiAirPurifier6",
+                    "MiAirPurifier6"
                   ]
                 },
                 {
                   "title": "Air Purifier 6 Pro (xiaomi.airp.va6)",
                   "enum": [
-                    "XiaomiAirPurifier6Pro"
-                  ]
-                },
-                {
-                  "title": "Air Purifier 6 Pro (xiaomi.airp.va6) (type alias)",
-                  "enum": [
+                    "XiaomiAirPurifier6Pro",
                     "MiAirPurifier6Pro"
-                  ]
-                },
-                {
-                  "title": "Air Purifier 4 (type alias)",
-                  "enum": [
-                    "MiAirPurifier4"
-                  ]
-                },
-                {
-                  "title": "Air Purifier 4 Lite (type alias)",
-                  "enum": [
-                    "MiAirPurifier4Lite"
-                  ]
-                },
-                {
-                  "title": "Air Purifier 4 Pro (type alias)",
-                  "enum": [
-                    "MiAirPurifier4Pro"
-                  ]
-                },
-                {
-                  "title": "Air Purifier 4 Compact (type alias)",
-                  "enum": [
-                    "MiAirPurifier4Compact"
-                  ]
-                },
-                {
-                  "title": "Air Purifier 6 (xiaomi.airp.mc6) (type alias)",
-                  "enum": [
-                    "MiAirPurifier6"
-                  ]
-                },
-                {
-                  "title": "Air Purifier 3 (type alias)",
-                  "enum": [
-                    "MiAirPurifier3"
-                  ]
-                },
-                {
-                  "title": "Air Purifier 3H (type alias)",
-                  "enum": [
-                    "MiAirPurifier3H"
-                  ]
-                },
-                {
-                  "title": "Air Purifier 3C (type alias)",
-                  "enum": [
-                    "MiAirPurifier3C"
                   ]
                 },
                 {
@@ -286,7 +231,7 @@
             "airQualityName": {
               "title": "Air quality name",
               "type": "string",
-              "description": "Leave the name blank to omit the separate air-quality accessory.",
+              "description": "Optional. Leave blank to use the purifier name followed by Air Quality. Select Hide air quality accessory to omit it.",
               "condition": {
                 "functionBody": "var d = model.deviceCfgs && model.deviceCfgs[arrayIndices[0]]; return !!d && [\"MiAirPurifier\", \"MiAirPurifier2\", \"MiAirPurifier2S\", \"MiAirPurifierPro\", \"XiaomiAirPurifier4\", \"XiaomiAirPurifier4Lite\", \"XiaomiAirPurifier4Pro\", \"XiaomiAirPurifier4Compact\", \"MiAirPurifier4\", \"MiAirPurifier4Lite\", \"MiAirPurifier4Pro\", \"MiAirPurifier4Compact\", \"XiaomiAirPurifier5\", \"MiAirPurifier5\", \"XiaomiAirPurifier5Pro\", \"MiAirPurifier5Pro\", \"XiaomiAirPurifier6Pro\", \"MiAirPurifier6Pro\", \"XiaomiAirPurifier6\", \"MiAirPurifier6\", \"XiaomiAirPurifier3\", \"XiaomiAirPurifier3H\", \"XiaomiAirPurifier3C\", \"MiAirPurifier3\", \"MiAirPurifier3H\", \"MiAirPurifier3C\"].indexOf(d.type) !== -1 && (d.airQualityDisable !== true);"
               }
