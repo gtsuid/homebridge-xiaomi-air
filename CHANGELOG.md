@@ -1,4 +1,8 @@
 # Changelog
+
+## 0.0.7
+- Fix expose filter life and status in purifier accessory details
+
 ## 0.0.6
 - Fix air purifier sensors information on accesory settings
 
